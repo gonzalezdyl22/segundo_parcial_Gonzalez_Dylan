@@ -1,0 +1,11 @@
+Nombre producto	Cantidad	Subtotal
+Mouse Logitech	1	$15000.0
+Teclado Redragon	2	$46000.2
+Monitor Samsung 24	3	$360000.6
+GPU RTX 4060	1	$550000.5
+Disco SSD 1TB	2	$140001.4
+Memoria RAM 16GB	2	$80001.6
+Parlantes Genius	1	$25000.9
+Auriculares Sony	1	$35000.3
+
+TOTAL A PAGAR: $1251005.5
